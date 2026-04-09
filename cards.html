@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+.services h1{
+color: green;padding-bottom: 30px;text-align: center;
+}
+body{
+    margin: 0;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: gainsboro;
+}
+
+.services-container{
+ display: flex;justify-content: center;gap: 20px;flex-wrap:wrap-reverse; 
+}
+
+.service-card{
+background-color: azure;
+width: 247px;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 6px 11px rgb(114, 90, 60);
+transform: transform 0.6s;
+
+}
+.service-card:hover{
+transform: translateY(-16px);
+
+}
+
+
+
+</style>
+
+
+      <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="services">
+        <h1>Our Services</h1>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h2>Web Design</h2>
+                <p>We create modern and responsive websites.</p>
+            </div>
+
+            <div class="service-card">
+                <h2>App Development</h2>
+                <p>We build mobile and web applications.</p>
+            </div>
+
+            <div class="service-card">
+                <h2>SEO Optimization</h2>
+                <p>Improve your visibility on search engines.</p>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>
